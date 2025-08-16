@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Carta para Mi Novia Preciosa ❤️</title>
+  <link rel="stylesheet" href="Brenda.css">
+</head>
+<body>
+  <!-- Corazones flotantes -->
+  <div class="hearts">
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+  </div>
+
+  <div class="container">
+    <header>
+      <div class="chip">Para <span id="nombre-destino">Mi amor</span> 💖</div>
+      <h1>Una carta desde mi corazón</h1>
+      <p class="sub">Hoy <span id="fecha"></span>, quiero recordarte lo mucho que significas para mí.</p>
+    </header>
+
+    <!-- Imagen principal -->
+    <img class="hero" src="Mi.jpg" alt="Nosotros">
+
+    <div class="content">
+      <p><strong><span id="nombre">Amor</span></strong> Quiero decirte q en verdad estoy muy feliz por q estoy contigo me has echo sentir comodo siento paz cuando estoy contigo 
+        eres lo mejor q me ha pasado te amo demaciado como no te imaginas quiero quedarte contigo por el resto de mi vida contigo llegar hacer una familia contigo casarnos y tener 20 hijos jaja pero encerio eres el amor de 
+        mi vida Mi Niña Peshoshaa recuerda q estamos conectados Amor, Mi Chulaaa me hubiera gustado estar contigo el fiesta pero ni modos sabes q te amo,te quiero, te adoro
+        te admiro demaciado se q cumpliras tus sueños Amor echale ganas a la vida Mi Amor atte: Tu novio informatico ❤️</p>
+
+      <div class="btns">
+        <button class="primary" onclick="toggle('mas')">Leer más 💌</button>
+        <button class="ghost" onclick="toggle('recuerdos')">Nuestros recuerdos 📸</button>
+        <button class="ghost" onclick="window.print()">Imprimir / Guardar PDF 🖨️</button>
+      </div>
+
+      <div id="mas" class="section" style="display:none">
+        <h3>10 cosas que amo de ti</h3>
+        <div class="reasons">
+          <div class="reason">Tu sonrisa que alegra mis días.</div>
+          <div class="reason">Cómo me escuchas y me entiendes.</div>
+          <div class="reason">Tu forma de cuidar a quienes amas.</div>
+          <div class="reason">Tus metas y la fuerza con la que luchas por ellas.</div>
+          <div class="reason">Que haces mágicos los momentos simples.</div>
+          <div class="reason">Tu sentido del humor.</div>
+          <div class="reason">Tus abrazos que se sienten como hogar.</div>
+          <div class="reason">Tu mirada, que me calma y me inspira.</div>
+          <div class="reason">Que confías en mí y en nosotros.</div>
+          <div class="reason">Que a tu lado todo vale la pena.</div>
+        </div>
+      </div>
+
+      <div id="recuerdos" class="section" style="display:none">
+        <h3>Nuestros recuerdos</h3>
+        <div class="gallery">
+          <img src="Num1.jpg" alt="Recuerdo 1">
+          <img src="Num2.jpg" alt="Recuerdo 2">
+          <img src="Num3.jpg" alt="Recuerdo 3">
+        </div>
+      </div>
+
+      <p style="margin-top:18px">Te amoo Mi Chulaa</p>
+      <p class="signature" id="firma">Tu persona favorita</p>
+    </div>
+
+    <div class="footer">
+      <span>Hecho por Tu novio <span id="autor">Usiel_Rojas</span></span>
+      <span>Para: Mi Peshoshaa <strong id="para"></strong></span>
+    </div>
+  </div>
+
+  <script>
+    const datos = {
+      para: "Mi Amor",
+      nombre: "Mi Niña Chulaa",
+      autor: "Usiel",
+      firma: "Tu novio Usiel",
+      fecha: "05 de agosto de 2025"
+    };
+
+    document.getElementById('para').textContent = datos.para;
+    document.getElementById('autor').textContent = datos.autor;
+    document.getElementById('firma').textContent = datos.firma;
+    document.getElementById('nombre').textContent = datos.nombre;
+    document.getElementById('nombre-destino').textContent = datos.para;
+    document.getElementById('fecha').textContent = datos.fecha;
+
+    function toggle(id){
+      const el = document.getElementById(id);
+      el.style.display = (el.style.display === 'none' || !el.style.display) ? 'block' : 'none';
+    }
+  </script>
+</body>
+</html>
